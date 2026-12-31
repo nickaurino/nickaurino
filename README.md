@@ -1,37 +1,28 @@
 # Hi, I'm Nick 👋
 
-Computer Science grad (LMU '26) who builds software inspired by things I wish existed.
-Published researcher and iOS developer. I like turning "someone should make this" into
-something you can actually open.
+Computer science grad (LMU '26) who builds software inspired by things I wish existed.
+I'm looking for new-grad software and ML engineering roles. Right now I evaluate AI coding agents at DataAnnotation.
 
-🎓 CS, LMU 2026 · minors in Data Science & Statistics and Immersive Media
-🏆 Published at the MisD workshop @ ICWSM 2026 · won LMU's Hannon Library Grand Prize for Undergraduate Research
-🔭 Currently building **Cadence** · **Dabble** is [live on the App Store](https://apps.apple.com/us/app/dabble-hobby-finder/id6777279546)
-🌐 [Portfolio](https://nick-aurino.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/nick-aurino/) · ✉️ nickaurino@gmail.com
+🌐 [nickaurino.com](https://nickaurino.com) · 💼 [LinkedIn](https://www.linkedin.com/in/nick-aurino/) · ✉️ nickaurino@gmail.com
 
-## Things I've built
+## Try something I made
 
-**🔬 M4Health** — the first large-scale benchmark (660K+ videos) for AI-generated health
-misinformation in short-form video. I built the data pipeline. Published at ICWSM 2026.
-[Read the paper](https://workshop-proceedings.icwsm.org/abstract.php?id=2026_43) · [DOI](https://doi.org/10.36190/2026.43)
+**🔥 [S'more or Less](https://smoreorless.io)**: a real-time multiplayer trivia game where up to 8 players join a live table by link and play on their own phones. In a 910-game test with simulated players, 0 of 941,898 messages leaked an answer. *React · TypeScript · Cloudflare Durable Objects*
 
-**📱 Dabble** — a hobby discovery app that nudges you off the feed and into actually trying
-something. Built because boredom is where curiosity starts. *React Native · Expo · Firebase · iOS* · [App Store](https://apps.apple.com/us/app/dabble-hobby-finder/id6777279546)
+**📱 [Dabble](https://apps.apple.com/us/app/dabble-hobby-finder/id6777279546)**: a hobby discovery app that nudges you off the feed and into trying something for yourself. Live on the App Store. *React Native · Expo* · [Code](https://github.com/nickaurino/dabble)
 
-**🏃 Cadence** — an iOS app that detects your walking or running cadence and matches music to
-your pace, using a native Swift MusicKit module. *React Native · Expo · iOS*
+**🏃 [Cadence](https://apps.apple.com/app/cadence-music-at-your-pace/id6779089068)**: matches Apple Music to your walking or running pace. Apple's catalog has no BPM, so the app works out each song's tempo on the phone. Live on the App Store. *React Native · Swift* · [Code](https://github.com/nickaurino/cadence)
 
-**⚔️ CodeFades** — a real-time 1v1 competitive coding platform: Elo matchmaking, in-browser
-editor, Docker-sandboxed execution, and WebSocket match sync. *Next.js · WebSockets · Docker*
+## Also building
 
-**🧮 Logos** — a statically-typed programming language for encoding mathematical theorems,
-built from scratch with sum/product types, lazy evaluation, and a package system.
+**🤖 Jarvis Prime**: my always-on AI assistant. It runs Claude and Codex on a Mac Mini from one shared set of rules and memory, and I can talk to it out loud. *Python · Claude Code · Codex*
 
-**🛰️ Project Skywalker** — led avionics for a 2U CubeSat mission carrying an experimental MHD
-pump payload, building onboard data acquisition and telemetry for microgravity experiments. *Python · Embedded Systems*
+## Research
 
-More on my [portfolio →](https://nick-aurino.vercel.app)
+**🔬 [M4Health](https://github.com/nickaurino/M4Health)**: a benchmark of 660,000+ short-form videos for studying AI-generated health misinformation. I built the TikTok side of the data pipeline (500,000+ videos) and hand-labeled all 3,000 expert samples. Published in the MisD workshop at ICWSM 2026 and won LMU's Hannon Library Grand Prize. [Read the paper](https://workshop-proceedings.icwsm.org/abstract.php?id=2026_43)
 
-## Tools I reach for
+## Earlier work
 
-`TypeScript` · `React / React Native` · `Next.js` · `Python` · `Swift` · `Node.js` · `Firebase / Supabase`
+- **[CodeFades](https://codefades.vercel.app)**: a real-time 1v1 coding duel, built by a team of three. I set up the Next.js and Supabase app and built the core duel loop.
+- **[Logos](https://github.com/rTarazi1105/Logos)**: a statically-typed language for mathematical statements, built with three classmates.
+- **Project Skywalker**: led avionics for a 2U CubeSat research project.
