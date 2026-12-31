@@ -17,16 +17,8 @@ I'm looking for new-grad software and ML engineering roles. Right now I evaluate
 
 **🤖 Jarvis Prime**: my always-on AI assistant on a Mac Mini. It works with four AI agents (Claude, Codex, Muse and Antigravity), one safety check screens the commands they run, and I can talk to it out loud. *Python · Claude Code · Codex*
 
-## Live numbers
-
 <!-- live:start -->
-- **S'more or Less**: 317 automated tests passing · updated Dec 2, 2026
-- **Dabble**: Version 1.0 on the App Store · updated Jun 10, 2026
-- **Cadence**: Version 1.0 on the App Store · updated Jun 23, 2026
-- **Interview practice**: 55 LeetCode problems solved in Python · updated Dec 3, 2026
 <!-- live:end -->
-
-*A script on my Mac Mini checks these every day.*
 
 ## Research
 
