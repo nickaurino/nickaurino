@@ -20,6 +20,10 @@ I'm looking for new-grad software and ML engineering roles. Right now I evaluate
 ## Live numbers
 
 <!-- live:start -->
+- **S'more or Less**: 317 automated tests passing · updated Dec 2, 2026
+- **Dabble**: Version 1.0 on the App Store · updated Jun 10, 2026
+- **Cadence**: Version 1.0 on the App Store · updated Jun 23, 2026
+- **Interview practice**: 55 LeetCode problems solved in Python · updated Dec 3, 2026
 <!-- live:end -->
 
 *A script on my Mac Mini checks these every day.*
