@@ -1,7 +1,8 @@
 {
   "facts": {
     "S'more or Less": {
-      "fact": "300+ automated tests passing"
+      "fact": "300+ automated tests passing",
+      "updated": "2026-12-31"
     }
   }
 }
