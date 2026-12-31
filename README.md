@@ -15,7 +15,14 @@ I'm looking for new-grad software and ML engineering roles. Right now I evaluate
 
 ## Also building
 
-**🤖 Jarvis Prime**: my always-on AI assistant. It runs Claude and Codex on a Mac Mini from one shared set of rules and memory, and I can talk to it out loud. *Python · Claude Code · Codex*
+**🤖 Jarvis Prime**: my always-on AI assistant on a Mac Mini. It works with four AI agents (Claude, Codex, Muse and Antigravity), one safety check screens the commands they run, and I can talk to it out loud. *Python · Claude Code · Codex*
+
+## Live numbers
+
+<!-- live:start -->
+<!-- live:end -->
+
+*A script on my Mac Mini checks these every day.*
 
 ## Research
 
